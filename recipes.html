@@ -1,0 +1,560 @@
+<!-- Author: Snikhadha Sinha -->
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+<meta charset="UTF-8">
+
+<meta name="viewport"
+      content="width=device-width, initial-scale=1.0">
+
+<meta name="description"
+      content="Quick and easy breakfast recipes for busy students.">
+
+<meta name="keywords"
+      content="breakfast recipes, easy meals, healthy breakfast">
+
+<meta name="author"
+      content="Snikhadha Sinha">
+
+<title>Simple Breakfast | Recipes</title>
+
+<link rel="preconnect"
+      href="https://fonts.googleapis.com">
+
+<link rel="preconnect"
+      href="https://fonts.gstatic.com"
+      crossorigin>
+
+<link href="https://fonts.googleapis.com/css2?family=Belleza&family=Cinzel+Decorative:wght@400;700&display=swap"
+      rel="stylesheet">
+
+<link rel="stylesheet"
+      href="styles.css">
+
+<style>
+
+.search-area{
+display:flex;
+gap:15px;
+justify-content:center;
+margin-bottom:40px;
+}
+
+.search-area input{
+padding:12px;
+width:300px;
+}
+
+.recipe-grid{
+display:grid;
+grid-template-columns:repeat(3,1fr);
+gap:25px;
+}
+
+.recipe-card{
+background:var(--cream);
+overflow:hidden;
+}
+
+.recipe-card img{
+width:100%;
+height:220px;
+object-fit:cover;
+}
+
+.recipe-content{
+padding:20px;
+}
+
+.tag{
+display:inline-block;
+background:var(--peach);
+padding:6px 12px;
+margin-bottom:10px;
+}
+
+@media(max-width:768px){
+
+.recipe-grid{
+grid-template-columns:1fr;
+}
+
+.search-area{
+flex-direction:column;
+}
+
+.search-area input{
+width:100%;
+}
+
+}
+
+</style>
+
+</head>
+
+<body>
+<a href="#main-content"
+   class="skip-link">
+
+Skip to Main Content
+
+</a>
+<header>
+
+<div class="header-left">
+
+<img src="logo.png"
+alt="Simple Breakfast Logo">
+
+<a href="index.html"
+class="logo-text">
+
+Simple Breakfast
+
+</a>
+
+</div>
+
+<nav>
+
+<ul>
+
+<li><a href="index.html">Home</a></li>
+<li><a href="about.html">About</a></li>
+<li><a class="active" href="recipes.html">Recipes</a></li>
+<li><a href="contact.html">Contact</a></li>
+
+</ul>
+
+</nav>
+
+</header>
+
+<main id="main-content">
+
+<div class="green-banner">
+
+<h1>Breakfast Recipes</h1>
+
+<h2>Breakfast Tip</h2>
+
+<p>
+
+Aim to include
+protein,
+whole grains,
+and fruit
+in your breakfast.
+
+</p>
+
+</div>
+
+<div class="search-area">
+
+<input
+type="text"
+id="searchInput"
+aria-label="Search recipes"
+placeholder="Search recipes">
+
+</div>
+
+<section class="recipe-grid">
+
+<article class="recipe-card">
+
+<img src="recipe-avo-toast.png"
+alt="Avocado toast">
+
+<div class="recipe-content">
+
+<span class="tag">Quick Mornings</span>
+
+<h3>Avocado Toast</h3>
+
+<div class="recipe-details">
+
+<p><strong>Prep Time:</strong> 5 minutes</p>
+
+<p><strong>Cook Time:</strong> 3 minutes</p>
+
+<p><strong>Total Time:</strong> 8 minutes</p>
+
+<p><strong>Servings:</strong> 2</p>
+
+<p><strong>Calories:</strong> 280</p>
+
+<p><strong>Protein:</strong> 10g</p>
+
+<p><strong>Carbohydrates:</strong> 28g</p>
+
+<p><strong>Fat:</strong> 15g</p>
+
+</div>
+
+<h4>Ingredients</h4>
+
+<ul>
+
+<li>2 slices whole grain bread</li>
+<li>1 ripe avocado</li>
+<li>1 teaspoon lime juice</li>
+<li>Salt and pepper</li>
+<li>1 egg (optional)</li>
+
+</ul>
+
+<h4>Instructions</h4>
+
+<ol>
+
+<li>Toast bread until crisp.</li>
+
+<li>Mash avocado with lime juice.</li>
+
+<li>Spread avocado on toast.</li>
+
+<li>Add salt and pepper.</li>
+
+<li>Top with egg if desired.</li>
+
+<li>Serve immediately.</li>
+
+</ol>
+
+</div>
+
+</article>
+
+<article class="recipe-card">
+
+<img src="recipe-yogurt-bowl.png"
+alt="Berry yogurt bowl">
+
+<div class="recipe-content">
+
+<span class="tag">Healthy</span>
+
+<h3>Berry Yogurt Bowl</h3>
+
+<div class="recipe-details">
+
+<p><strong>Prep Time:</strong> 5 minutes</p>
+
+<p><strong>Cook Time:</strong> 0 minutes</p>
+
+<p><strong>Total Time:</strong> 5 minutes</p>
+
+<p><strong>Servings:</strong> 1</p>
+
+<p><strong>Calories:</strong> 250</p>
+
+<p><strong>Protein:</strong> 17g</p>
+
+<p><strong>Carbohydrates:</strong> 30g</p>
+
+<p><strong>Fat:</strong> 6g</p>
+
+</div>
+<h3>Berry Yogurt Bowl</h3>
+
+<p><strong>Ingredients:</strong></p>
+
+<ul>
+<li>1 cup Greek yogurt</li>
+<li>1/2 cup mixed berries</li>
+<li>1/4 cup granola</li>
+<li>1 tsp honey</li>
+</ul>
+
+<p><strong>Instructions:</strong></p>
+
+<ol>
+<li>Add yogurt to a bowl.</li>
+<li>Top with fresh berries.</li>
+<li>Sprinkle granola over berries.</li>
+<li>Drizzle with honey.</li>
+<li>Serve immediately.</li>
+</ol>
+
+</div>
+
+</article>
+
+<article class="recipe-card">
+
+<img src="recipe-oats.png"
+alt="Overnight oats">
+
+<div class="recipe-content">
+
+<span class="tag">Meal Prep</span>
+
+<h3>Matcha Overnight Oats</h3>
+
+<div class="recipe-details">
+
+<p><strong>Prep Time:</strong> 5 minutes</p>
+
+<p><strong>Chill Time:</strong> 8 hours</p>
+
+<p><strong>Total Time:</strong> 8 hours 5 minutes</p>
+
+<p><strong>Servings:</strong> 1</p>
+
+<p><strong>Calories:</strong> 320</p>
+
+<p><strong>Protein:</strong> 11g</p>
+
+<p><strong>Carbohydrates:</strong> 48g</p>
+
+<p><strong>Fat:</strong> 8g</p>
+
+</div>
+
+<p><strong>Ingredients:</strong></p>
+
+<ul>
+<li>1/2 cup rolled oats</li>
+<li>1 cup milk</li>
+<li>1 tsp matcha powder</li>
+<li>1 tbsp honey</li>
+<li>Fresh fruit for topping</li>
+</ul>
+
+<p><strong>Instructions:</strong></p>
+
+<ol>
+<li>Combine oats, milk, matcha, and honey in a jar.</li>
+<li>Stir thoroughly.</li>
+<li>Cover and refrigerate overnight.</li>
+<li>Add fruit before serving.</li>
+<li>Enjoy chilled.</li>
+</ol>
+
+</div>
+
+</article>
+
+<article class="recipe-card">
+
+<img src="recipe-pancakes.png"
+alt="Banana pancakes">
+
+<div class="recipe-content">
+
+<span class="tag">Budget</span>
+
+<h3>Banana Pancakes</h3>
+<div class="recipe-details">
+
+<p><strong>Prep Time:</strong> 5 minutes</p>
+
+<p><strong>Cook Time:</strong> 10 minutes</p>
+
+<p><strong>Total Time:</strong> 15 minutes</p>
+
+<p><strong>Servings:</strong> 2</p>
+
+<p><strong>Calories:</strong> 210</p>
+
+<p><strong>Protein:</strong> 12g</p>
+
+<p><strong>Carbohydrates:</strong> 20g</p>
+
+<p><strong>Fat:</strong> 9g</p>
+
+</div>
+<p><strong>Ingredients:</strong></p>
+
+<ul>
+<li>1 ripe banana</li>
+<li>2 eggs</li>
+<li>1/2 tsp cinnamon</li>
+</ul>
+
+<p><strong>Instructions:</strong></p>
+
+<ol>
+<li>Mash banana in a bowl.</li>
+<li>Mix in eggs and cinnamon.</li>
+<li>Heat a non-stick skillet.</li>
+<li>Pour small amounts of batter onto skillet.</li>
+<li>Cook 2 minutes per side.</li>
+<li>Serve warm.</li>
+</ol>
+
+</div>
+
+</article>
+
+<article class="recipe-card">
+
+<img src="recipe-omelet.png"
+alt="Vegetable omelet">
+
+<div class="recipe-content">
+
+<span class="tag">Protein</span>
+
+<h3>Veggie Omelet</h3>
+<div class="recipe-details">
+
+<p><strong>Prep Time:</strong> 5 minutes</p>
+
+<p><strong>Cook Time:</strong> 8 minutes</p>
+
+<p><strong>Total Time:</strong> 13 minutes</p>
+
+<p><strong>Servings:</strong> 1</p>
+
+<p><strong>Calories:</strong> 240</p>
+
+<p><strong>Protein:</strong> 18g</p>
+
+<p><strong>Carbohydrates:</strong> 5g</p>
+
+<p><strong>Fat:</strong> 15g</p>
+
+</div>
+<p><strong>Ingredients:</strong></p>
+
+<ul>
+<li>2 eggs</li>
+<li>1/4 cup spinach</li>
+<li>1/4 cup diced tomatoes</li>
+<li>2 tbsp shredded cheese</li>
+<li>Salt and pepper</li>
+</ul>
+
+<p><strong>Instructions:</strong></p>
+
+<ol>
+<li>Whisk eggs with salt and pepper.</li>
+<li>Cook eggs in a skillet.</li>
+<li>Add spinach and tomatoes.</li>
+<li>Sprinkle cheese on top.</li>
+<li>Fold omelet in half.</li>
+<li>Serve immediately.</li>
+</ol>
+
+</div>
+
+</article>
+
+<article class="recipe-card">
+
+<img src="recipe-burrito.png"
+alt="Breakfast burrito">
+
+<div class="recipe-content">
+
+<span class="tag">Easy</span>
+
+<h3>Breakfast Burrito</h3>
+<div class="recipe-details">
+
+<p><strong>Prep Time:</strong> 5 minutes</p>
+
+<p><strong>Cook Time:</strong> 8 minutes</p>
+
+<p><strong>Total Time:</strong> 13 minutes</p>
+
+<p><strong>Servings:</strong> 1</p>
+
+<p><strong>Calories:</strong> 240</p>
+
+<p><strong>Protein:</strong> 18g</p>
+
+<p><strong>Carbohydrates:</strong> 5g</p>
+
+<p><strong>Fat:</strong> 15g</p>
+
+</div>
+<p><strong>Ingredients:</strong></p>
+
+<ul>
+<li>2 scrambled eggs</li>
+<li>1 tortilla</li>
+<li>1/4 cup black beans</li>
+<li>2 tbsp salsa</li>
+<li>2 tbsp shredded cheese</li>
+</ul>
+
+<p><strong>Instructions:</strong></p>
+
+<ol>
+<li>Warm tortilla in a skillet.</li>
+<li>Add eggs, beans, cheese, and salsa.</li>
+<li>Fold the sides inward.</li>
+<li>Roll tightly into a burrito.</li>
+<li>Slice in half and serve.</li>
+</ol>
+
+</div>
+
+</article>
+
+</section>
+
+</main>
+
+<footer>
+
+<nav>
+
+<ul>
+<li><a href="index.html">Home</a></li>
+<li><a href="about.html">About</a></li>
+<li><a href="recipes.html">Recipes</a></li>
+<li><a href="contact.html">Contact</a></li>
+</ul>
+
+</nav>
+
+<p>
+© 2026 Simple Breakfast
+</p>
+
+</footer>
+
+<script>
+
+const searchInput =
+document.getElementById("searchInput");
+
+const recipeCards =
+document.querySelectorAll(".recipe-card");
+
+searchInput.addEventListener("keyup", function() {
+
+const searchText =
+this.value.toLowerCase();
+
+recipeCards.forEach(card => {
+
+const searchableText =
+card.textContent.toLowerCase();
+
+if (searchableText.includes(searchText)) {
+
+card.style.display = "block";
+
+} else {
+
+card.style.display = "none";
+
+}
+
+});
+
+});
+
+</script>
+
+</body>
+</html>

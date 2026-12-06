@@ -1,0 +1,366 @@
+<!-- Author: Snikhadha Sinha -->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+
+    <meta name="viewport"
+          content="width=device-width, initial-scale=1.0">
+
+    <meta name="description"
+          content="Simple Breakfast provides quick, healthy, and affordable breakfast ideas for busy students.">
+
+    <meta name="keywords"
+          content="breakfast recipes, students, healthy breakfast, easy meals, college breakfast">
+
+    <meta name="author"
+          content="Snikhadha Sinha">
+
+    <meta name="robots"
+          content="index, follow">
+
+    <title>Simple Breakfast | Home</title>
+
+    <link rel="preconnect"
+          href="https://fonts.googleapis.com">
+
+    <link rel="preconnect"
+          href="https://fonts.gstatic.com"
+          crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=Belleza&family=Cinzel+Decorative:wght@400;700&display=swap"
+          rel="stylesheet">
+
+    <link rel="stylesheet" href="styles.css">
+
+    <style>
+
+        .home-hero{
+            background-color: var(--cream);
+            display:flex;
+            gap:20px;
+            padding:20px;
+            margin-bottom:40px;
+            align-items:center;
+        }
+
+        .home-hero-img{
+            flex:1;
+        }
+
+        .home-hero-img img{
+            width:100%;
+            height:100%;
+            object-fit:cover;
+        }
+
+        .home-hero-content{
+            flex:2;
+            background-color:var(--matcha);
+            padding:40px;
+            text-align:center;
+        }
+
+        .home-hero-content h1{
+            margin-bottom:15px;
+            font-size:42px;
+        }
+
+        .home-hero-content p{
+            font-size:20px;
+            margin-bottom:20px;
+        }
+
+        .home-grid{
+            display:grid;
+            grid-template-columns:1fr 1fr;
+            gap:30px;
+            margin-bottom:40px;
+        }
+
+        .category-list{
+            display:flex;
+            flex-direction:column;
+            gap:20px;
+        }
+
+        .category-card{
+            display:flex;
+            gap:15px;
+            background:#fff;
+            padding:15px;
+        }
+
+        .category-card img{
+            width:140px;
+            height:100px;
+            object-fit:cover;
+        }
+
+        .featured{
+            background:var(--cream);
+            padding:25px;
+            text-align:center;
+        }
+
+        .featured img{
+            width:100%;
+            margin-bottom:15px;
+        }
+
+        .tips-section{
+            background:white;
+            padding:30px;
+            margin-top:40px;
+        }
+
+        .tips-grid{
+            display:grid;
+            grid-template-columns:repeat(3,1fr);
+            gap:20px;
+            margin-top:20px;
+        }
+
+        .tip-card{
+            background:var(--cream);
+            padding:20px;
+            text-align:center;
+        }
+
+        @media(max-width:768px){
+
+            .home-hero{
+                flex-direction:column;
+            }
+
+            .home-grid{
+                grid-template-columns:1fr;
+            }
+
+            .tips-grid{
+                grid-template-columns:1fr;
+            }
+
+            .category-card{
+                flex-direction:column;
+                text-align:center;
+            }
+
+            .category-card img{
+                width:100%;
+                height:auto;
+            }
+        }
+
+    </style>
+</head>
+
+<body>
+<a href="#main-content"
+   class="skip-link">
+
+Skip to Main Content
+
+</a>
+<header>
+
+    <div class="header-left">
+        <img src="logo.png"
+             alt="Simple Breakfast Logo">
+
+        <a href="index.html"
+           class="logo-text">
+            Simple Breakfast
+        </a>
+    </div>
+
+    <nav>
+        <ul>
+            <li><a class="active" href="index.html">Home</a></li>
+            <li><a href="about.html">About</a></li>
+            <li><a href="recipes.html">Recipes</a></li>
+            <li><a href="contact.html">Contact</a></li>
+        </ul>
+    </nav>
+
+</header>
+
+<main id="main-content">
+    <section class="home-hero">
+
+        <div class="home-hero-img">
+
+            <img src="start_your_morning_right.png"
+                 alt="Healthy breakfast foods arranged on a table">
+
+        </div>
+
+        <div class="home-hero-content">
+
+            <h1>START YOUR MORNING RIGHT</h1>
+
+            <p>
+                Simple recipes, healthy ingredients,
+                and student-friendly meal ideas.
+            </p>
+
+            <a href="recipes.html" class="btn">
+    Explore Recipes
+</a>
+
+        </div>
+
+    </section>
+
+    <section class="home-grid">
+
+        <div class="category-list">
+
+            <article class="category-card">
+
+                <img src="quick-mornings.png"
+                     alt="Quick breakfast options">
+
+                <div>
+
+                    <h3>Quick Mornings</h3>
+
+                    <p>
+                        Easy meals you can make in
+                        less than 10 minutes.
+                    </p>
+
+                </div>
+
+            </article>
+
+            <article class="category-card">
+
+                <img src="healthy-choices.png"
+                     alt="Healthy breakfast bowl">
+
+                <div>
+
+                    <h3>Healthy Choices</h3>
+
+                    <p>
+                        Nutritious breakfast ideas
+                        packed with energy.
+                    </p>
+
+                </div>
+
+            </article>
+
+            <article class="category-card">
+
+                <img src="easy-recipes.png"
+                     alt="Simple breakfast meal">
+
+                <div>
+
+                    <h3>Easy Recipes</h3>
+
+                    <p>
+                        Affordable breakfast recipes
+                        designed for busy students.
+                    </p>
+
+                </div>
+
+            </article>
+
+        </div>
+
+        <aside class="featured">
+
+            <img src="featured-breakfast.png"
+                 alt="Featured breakfast of the week">
+
+            <h2>Featured Breakfast</h2>
+
+            <p>
+                Fresh fruit, fluffy pancakes,
+                and protein-rich sides make
+                this week's featured breakfast
+                a student favorite.
+            </p>
+
+        </aside>
+
+    </section>
+
+    <section class="green-banner">
+
+        <h2>Why Breakfast Matters</h2>
+
+        <p>
+            Research consistently shows that
+            eating breakfast can improve focus,
+            concentration, and energy levels.
+            Our goal is to help students
+            build healthy breakfast habits.
+        </p>
+
+    </section>
+
+    <section class="tips-section">
+
+        <h2 style="text-align:center;">
+            Student Breakfast Tips
+        </h2>
+
+        <div class="tips-grid">
+
+            <article class="tip-card">
+                <h3>Meal Prep</h3>
+                <p>
+                    Prepare overnight oats
+                    and smoothie packs ahead
+                    of time.
+                </p>
+            </article>
+
+            <article class="tip-card">
+                <h3>Stay Balanced</h3>
+                <p>
+                    Include protein, fruit,
+                    and whole grains whenever
+                    possible.
+                </p>
+            </article>
+
+            <article class="tip-card">
+                <h3>Save Money</h3>
+                <p>
+                    Choose affordable ingredients
+                    and buy pantry staples in bulk.
+                </p>
+            </article>
+
+        </div>
+
+    </section>
+
+</main>
+
+<footer>
+
+    <nav>
+        <ul>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="about.html">About</a></li>
+            <li><a href="recipes.html">Recipes</a></li>
+            <li><a href="contact.html">Contact</a></li>
+        </ul>
+    </nav>
+
+    <p>
+        &copy; 2026 Simple Breakfast |
+        Healthy breakfast ideas for busy students.
+    </p>
+
+</footer>
+
+</body>
+</html>
